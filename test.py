@@ -1,3 +1,3 @@
-print('hello world')
+print('hello worldddddd')
 
-print('firure out what the life is')
+print('hello bad boys')
